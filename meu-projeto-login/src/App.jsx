@@ -1,10 +1,10 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import Home from './pages/Home';
-import Login from './pages/Login';
-import Cadastro from './pages/Cadastro';
-import Admin from './pages/Admin';
-import Dashboard from './pages/Dashboard';
+import Home from './pages/Home.jsx';
+import Login from './pages/Login.jsx';
+import Cadastro from './pages/Cadastro.jsx';
+import Admin from './pages/Admin.jsx';  // ← Agora correto!
+import Dashboard from './pages/Dashboard.jsx';
 
 function App() {
   return (
